@@ -1,0 +1,6 @@
+streamlit
+pandas
+sqlalchemy
+psutil
+numpy
+gputil
